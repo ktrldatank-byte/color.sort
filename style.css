@@ -1,0 +1,136 @@
+
+:root {
+  --page: #f6f4ef;       
+  --text: #222;          
+  --tube: #fff;          
+  --edge: #b9b3a6;       
+  --accent: #3b6cff;     
+}
+
+body.dark {
+  --page: #1b1d22;
+  --text: #eee;
+  --tube: #2a2d34;
+  --edge: #5a5f6b;
+  --accent: #7b9bff;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background: var(--page);
+  color: var(--text);
+  text-align: center;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.hidden {
+  display: none;
+}
+
+.howto {
+  max-width: 340px;
+  margin: 28px auto;
+  text-align: left;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 4px 22px 14px;
+  background: var(--tube);
+}
+
+.howto li {
+  margin: 6px 0;
+}
+
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  justify-content: center;
+  max-width: 720px;
+  margin: 16px auto;
+}
+
+.tube {
+  width: 62px;
+  height: 236px;
+  border: 3px solid var(--edge);
+  border-radius: 10px 10px 32px 32px;
+  background: var(--tube);
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  padding: 6px 0;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.tube.selected {
+  transform: translateY(-14px);
+  border-color: var(--accent);
+}
+
+.ball {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: #fff;
+  font-weight: 700;
+  line-height: 46px;
+}
+
+button {
+  font: inherit;
+  padding: 10px 18px;
+  margin: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--edge);
+  background: var(--tube);
+  color: var(--text);
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--accent);
+}
+
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+body.dark button.primary {
+  color: #111;
+}
+
+button.big {
+  font-size: 20px;
+  padding: 14px 40px;
+}
+
+.theme-btn {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+}
+
+#msg {
+  color: #d6455d;
+  font-weight: 600;
+  min-height: 24px;
+}
+
+#win {
+  display: none;
+  background: #2fae6a;
+  color: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  max-width: 300px;
+  margin: 12px auto;
+}
+
+#win button {
+  color: var(--text);
+}

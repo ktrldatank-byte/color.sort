@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Color Sort</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <center> <img src="images/logo.png" width="600" height="300"> </center>
+  <button id="themeBtn" class="theme-btn" onclick="toggleTheme()">Dark mode</button>
+
+  <div id="menuScreen">
+    <p>Sort the balls so every tube holds just one color.</p>
+    <button class="primary big" onclick="startGame()">Start Game</button>
+    </div>
+  </div>
+
+  <div id="gameScreen" class="hidden">
+    <p>Level <b id="level">1</b> &nbsp;|&nbsp; Moves <b id="moves">0</b></p>
+    <div id="msg"></div>
+    <div class="board" id="board"></div>
+    <button onclick="undo()">Undo</button>
+    <button onclick="newGame(level)">Restart</button>
+    <button onclick="showMenu()">Menu</button>
+    <div id="win">Solved!<br><button onclick="newGame(level + 1)">Next level</button></div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
